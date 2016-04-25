@@ -8,9 +8,9 @@ Currently the project is only designed to use shapefiles or feature classes with
 
 Somethings for futures updates.
 
-# TODO: Add static map showing the extents of the data on the html catalog.
-# TODO: Add ability to include raster data to the .gdb.
-# TODO: Add more specific exception outputs that general users could under stand. This is mainly for catching errors if the .gdb already exist.
-# TODO: Look at replacing the hard coding of the source datasets within the data theme modules with possibly a csv style input/data source.
+TODO: Add static map showing the extents of the data on the html catalog.
+TODO: Add ability to include raster data to the .gdb.
+TODO: Add more specific exception outputs that general users could under stand. This is mainly for catching errors if the .gdb already exist.
+TODO: Look at replacing the hard coding of the source datasets within the data theme modules with possibly a csv style input/data source.
 
 
